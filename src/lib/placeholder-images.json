@@ -1,0 +1,34 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-image",
+      "description": "A truck on a scenic road.",
+      "imageUrl": "https://media.discordapp.net/attachments/1281551151418048677/1417739857123475538/1758085736934.jpg?ex=68d0daa2&is=68cf8922&hm=96a1ab63306b81b262edc468dff27e0b17642ed98ff8bd56a07dbaec846c4896&=&format=webp&width=1201&height=722",
+      "imageHint": "truck landscape"
+    },
+    {
+      "id": "news-1",
+      "description": "A truck driving on a highway at sunset.",
+      "imageUrl": "https://picsum.photos/seed/news1/600/400",
+      "imageHint": "truck highway"
+    },
+    {
+      "id": "news-2",
+      "description": "A close-up of a truck's dashboard.",
+      "imageUrl": "https://picsum.photos/seed/news2/600/400",
+      "imageHint": "truck dashboard"
+    },
+    {
+      "id": "news-3",
+      "description": "A convoy of trucks on a winding road.",
+      "imageUrl": "https://picsum.photos/seed/news3/600/400",
+      "imageHint": "truck convoy"
+    },
+    {
+      "id": "achievements-bg",
+      "description": "Trucks lined up at night with lights on.",
+      "imageUrl": "https://media.discordapp.net/attachments/1281551151418048677/1417735782223056929/IMG_20250917_102508.jpg?ex=68d0d6d6&is=68cf8556&hm=a13ee8c96a6965ba2453b6bde4c6829c9fa1f81758d0d42ea29264f16b16d9b3&=&format=webp&width=1194&height=722",
+      "imageHint": "trucks night"
+    }
+  ]
+}

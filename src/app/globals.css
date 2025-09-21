@@ -1,0 +1,169 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 240 10% 3.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 3.9%;
+    --primary: 240 5.9% 10%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 240 4.8% 95.9%;
+    --secondary-foreground: 240 5.9% 10%;
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 46.1%;
+    --accent: 240 4.8% 95.9%;
+    --accent-foreground: 240 5.9% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 5.9% 90%;
+    --input: 240 5.9% 90%;
+    --ring: 240 5.9% 10%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 240 5% 10%;
+    --card-foreground: 0 0% 98%;
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 0 0% 95%;
+    --primary-foreground: 240 5.9% 10%;
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 0 0% 98%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Text Animation */
+@keyframes text-gradient-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animated-gradient-text {
+  background: linear-gradient(
+    -45deg,
+    #34d399,
+    #3b82f6,
+    #6ee7b7,
+    #60a5fa
+  );
+  background-size: 300%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: text-gradient-animation 5s ease-in-out infinite;
+}
+
+/* Border Animation */
+@keyframes border-glow {
+  0%, 100% {
+    border-color: hsl(var(--primary) / 0.2);
+    box-shadow: 0 0 5px hsl(var(--primary) / 0.1), inset 0 0 5px hsl(var(--primary) / 0.1);
+  }
+  50% {
+    border-color: hsl(var(--primary) / 0.8);
+    box-shadow: 0 0 15px hsl(var(--primary) / 0.4), inset 0 0 10px hsl(var(--primary) / 0.3);
+  }
+}
+
+.animated-border-glow {
+  animation: border-glow 4s ease-in-out infinite;
+}
+
+
+
+/* Snowfall Animation */
+@keyframes snowfall {
+  0% {
+    transform: translateY(-10vh);
+  }
+  100% {
+    transform: translateY(110vh);
+  }
+}
+
+.snowfall {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 9999;
+  overflow: hidden;
+}
+
+.snowflake {
+  position: absolute;
+  top: -10px;
+  background: white;
+  border-radius: 50%;
+  opacity: 0.8;
+  animation-name: snowfall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+/* Generate random positions, sizes, and animation durations */
+.snowflake:nth-of-type(1) { left: 1%; animation-duration: 12s; animation-delay: -1s; width: 2px; height: 2px; }
+.snowflake:nth-of-type(2) { left: 5%; animation-duration: 7s; animation-delay: -2s; width: 3px; height: 3px; }
+.snowflake:nth-of-type(3) { left: 10%; animation-duration: 9s; animation-delay: -3s; width: 1px; height: 1px; }
+.snowflake:nth-of-type(4) { left: 15%; animation-duration: 8s; animation-delay: -4s; width: 2px; height: 2px; }
+.snowflake:nth-of-type(5) { left: 20%; animation-duration: 11s; animation-delay: -5s; width: 3px; height: 3px; }
+.snowflake:nth-of-type(6) { left: 25%; animation-duration: 6s; animation-delay: -6s; width: 2px; height: 2px; }
+.snowflake:nth-of-type(7) { left: 30%; animation-duration: 10s; animation-delay: -7s; width: 1px; height: 1px; }
+.snowflake:nth-of-type(8) { left: 35%; animation-duration: 13s; animation-delay: -8s; width: 3px; height: 3px; }
+.snowflake:nth-of-type(9) { left: 40%; animation-duration: 7s; animation-delay: -9s; width: 2px; height: 2px; }
+.snowflake:nth-of-type(10) { left: 45%; animation-duration: 9s; animation-delay: -10s; width: 3px; height: 3px; }
+.snowflake:nth-of-type(11) { left: 50%; animation-duration: 12s; animation-delay: -1s; width: 2px; height: 2px; }
+.snowflake:nth-of-type(12) { left: 55%; animation-duration: 7s; animation-delay: -2s; width: 3px; height: 3px; }
+.snowflake:nth-of-type(13) { left: 60%; animation-duration: 9s; animation-delay: -3s; width: 1px; height: 1px; }
+.snowflake:nth-of-type(14) { left: 65%; animation-duration: 8s; animation-delay: -4s; width: 2px; height: 2px; }
+.snowflake:nth-of-type(15) { left: 70%; animation-duration: 11s; animation-delay: -5s; width: 3px; height: 3px; }
+.snowflake:nth-of-type(16) { left: 75%; animation-duration: 6s; animation-delay: -6s; width: 2px; height: 2px; }
+.snowflake:nth-of-type(17) { left: 80%; animation-duration: 10s; animation-delay: -7s; width: 1px; height: 1px; }
+.snowflake:nth-of-type(18) { left: 85%; animation-duration: 13s; animation-delay: -8s; width: 3px; height: 3px; }
+.snowflake:nth-of-type(19) { left: 90%; animation-duration: 7s; animation-delay: -9s; width: 2px; height: 2px; }
+.snowflake:nth-of-type(20) { left: 95%; animation-duration: 9s; animation-delay: -10s; width: 3px; height: 3px; }
+.snowflake:nth-of-type(21) { left: 3%; animation-duration: 10s; animation-delay: -5s; width: 2px; height: 2px; }
+.snowflake:nth-of-type(22) { left: 8%; animation-duration: 8s; animation-delay: -1s; width: 1px; height: 1px; }
+.snowflake:nth-of-type(23) { left: 18%; animation-duration: 12s; animation-delay: -3s; width: 3px; height: 3px; }
+.snowflake:nth-of-type(24) { left: 28%; animation-duration: 6s; animation-delay: -2s; width: 2px; height: 2px; }
+.snowflake:nth-of-type(25) { left: 38%; animation-duration: 14s; animation-delay: -7s; width: 1px; height: 1px; }
+.snowflake:nth-of-type(26) { left: 48%; animation-duration: 9s; animation-delay: -4s; width: 3px; height: 3px; }
+.snowflake:nth-of-type(27) { left: 58%; animation-duration: 11s; animation-delay: -8s; width: 2px; height: 2px; }
+.snowflake:nth-of-type(28) { left: 68%; animation-duration: 7s; animation-delay: -1s; width: 1px; height: 1px; }
+.snowflake:nth-of-type(29) { left: 78%; animation-duration: 13s; animation-delay: -6s; width: 3px; height: 3px; }
+.snowflake:nth-of-type(30) { left: 88%; animation-duration: 8s; animation-delay: -9s; width: 2px; height: 2px; }
